@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en" class="h-full">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tareef-e-Husn ✨ Page 4</title>
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;800&family=Great+Vibes&family=Noto+Nastaliq+Urdu:wght@400;700&family=Plus+Jakarta+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        .font-cursive { font-family: 'Great Vibes', cursive; }
+        .font-serif-luxury { font-family: 'Cinzel', serif; }
+        .font-sans-clean { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .font-urdu { font-family: 'Noto Nastaliq Urdu', serif; line-height: 2.2; }
+
+        :root {
+            --bg-dark: #0a0508;
+            --gold-primary: #ffd700;
+            --rose-accent: #ff2a6d;
+            --glass-bg: rgba(255, 255, 255, 0.03);
+            --glass-border: rgba(255, 215, 0, 0.18);
+        }
+
+        body {
+            background-color: var(--bg-dark);
+            color: #ffffff;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            overflow-x: hidden;
+            cursor: none;
+        }
+
+        /* Custom Cursor Follower */
+        #custom-cursor {
+            position: fixed; top: 0; left: 0;
+            width: 20px; height: 20px;
+            border: 2px solid var(--gold-primary);
+            border-radius: 50%;
+            pointer-events: none;
+            z-index: 9999;
+            transition: transform 0.1s ease;
+            box-shadow: 0 0 12px var(--gold-primary);
+        }
+
+        #cursor-dot {
+            position: fixed; top: 0; left: 0;
+            width: 6px; height: 6px;
+            background: var(--rose-accent);
+            border-radius: 50%;
+            pointer-events: none;
+            z-index: 10000;
+            box-shadow: 0 0 8px var(--rose-accent);
+        }
+
+        .gold-glow-card {
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.8), inset 0 0 15px rgba(255, 215, 0, 0.08);
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        .gold-glow-card:hover {
+            transform: translateY(-8px) scale(1.02);
+            box-shadow: 0 15px 35px rgba(255, 42, 109, 0.25), inset 0 0 20px rgba(255, 215, 0, 0.2);
+            border-color: rgba(255, 215, 0, 0.5);
+        }
+
+        .glass-card {
+            background: var(--glass-bg);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid var(--glass-border);
+        }
+
+        .gold-gradient-text {
+            background: linear-gradient(135deg, #FFF5C0 0%, #FFD700 50%, #B8860B 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .img-container {
+            position: relative;
+            overflow: hidden;
+            border-radius: 1rem;
+        }
+
+        .img-container img {
+            transition: transform 0.6s ease;
+        }
+
+        .gold-glow-card:hover .img-container img {
+            transform: scale(1.1);
+        }
+    </style>
+</head>
+<body class="relative min-h-screen flex flex-col justify-between items-center selection:bg-pink-500 selection:text-white">
+
+    <div id="custom-cursor"></div>
+    <div id="cursor-dot"></div>
+
+    <canvas id="particles-canvas" class="fixed inset-0 pointer-events-none z-0"></canvas>
+
+    <div class="fixed -top-32 -left-32 w-96 h-96 bg-pink-900/20 rounded-full blur-[120px] pointer-events-none"></div>
+    <div class="fixed -bottom-32 -right-32 w-96 h-96 bg-amber-600/15 rounded-full blur-[120px] pointer-events-none"></div>
+
+    <!-- Header -->
+    <header class="fixed top-0 left-0 right-0 z-50 px-6 py-4 flex justify-between items-center backdrop-blur-md bg-black/30 border-b border-white/5">
+        <div class="text-xs font-serif-luxury tracking-widest text-amber-300 flex items-center gap-2">
+            <i class="fa-solid fa-crown text-pink-500"></i>
+            <span>FOR MY MOTUUU</span>
+        </div>
+    </header>
+
+    <!-- PAGE 4 CONTENT -->
+    <main class="relative z-10 w-full min-h-screen flex flex-col justify-center items-center pt-24 pb-16 px-4">
+        
+        <!-- Section Title -->
+        <div class="text-center max-w-2xl mb-12">
+            <p class="text-xs md:text-sm font-serif-luxury tracking-widest text-amber-300 uppercase mb-2">
+                ✨ Tareef-e-Husn ✨
+            </p>
+            <h1 class="text-3xl md:text-5xl font-extrabold font-serif-luxury gold-gradient-text mb-3">
+                Dedicate These Words To My Motiii
+            </h1>
+            <p class="text-xs md:text-sm text-gray-300 italic font-sans-clean">
+                Just Imagine I'm Sitting Infront Of You
+            </p>
+        </div>
+
+        <!-- 6 PICS GRID CONTAINER -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 w-full max-w-6xl px-2">
+
+            <!-- CARD 1: HAIRS -->
+            <div class="glass-card gold-glow-card p-6 rounded-2xl flex flex-col items-center">
+                <div class="img-container w-full h-64 mb-5 border border-amber-400/30">
+                    <img src="IMages/hair.jpg" alt="Hairs" class="w-full h-full object-cover">
+                </div>
+                <span class="px-3 py-1 bg-pink-500/20 border border-pink-500/40 rounded-full text-pink-300 text-xs font-bold uppercase tracking-wider mb-3">
+                    (Zulfein) 💇‍♀️
+                </span>
+                <p class="font-urdu text-amber-200 text-base text-center my-2">
+                    Apne sir ik balaa toh leni thi<br>
+                    main ny yeah zulf apne sir leli
+                </p>
+                <p class="text-[11px] text-gray-400 italic mt-2 font-serif-luxury">- Murshid John Elia Sahab-</p>
+            </div>
+
+            <!-- CARD 2: EYES -->
+            <div class="glass-card gold-glow-card p-6 rounded-2xl flex flex-col items-center">
+                <div class="img-container w-full h-64 mb-5 border border-amber-400/30">
+                    <img src="IMages/eyes.jpg" alt="Eyes" class="w-full h-full object-cover">
+                </div>
+                <span class="px-3 py-1 bg-pink-500/20 border border-pink-500/40 rounded-full text-pink-300 text-xs font-bold uppercase tracking-wider mb-3">
+                    (Nigahain) 👀
+                </span>
+                <p class="font-urdu text-amber-200 text-base text-center my-2">
+                    didar-e-zul-jalal pe aamada ho gay<br>
+                 kya hausla nigahe-dil-e-natavan ka tha
+                </p>
+                <p class="text-[11px] text-gray-400 italic mt-2 font-serif-luxury">- Noor Ahmed Shaikh -</p>
+            </div>
+
+            <!-- CARD 3: CHEEKS -->
+            <div class="glass-card gold-glow-card p-6 rounded-2xl flex flex-col items-center">
+                <div class="img-container w-full h-64 mb-5 border border-amber-400/30">
+                    <img src="IMages/hijaab (2).png" alt="Cheeks" class="w-full h-full object-cover">
+                </div>
+                <span class="px-3 py-1 bg-pink-500/20 border border-pink-500/40 rounded-full text-pink-300 text-xs font-bold uppercase tracking-wider mb-3">
+                    (Hijaab) 😊
+                </span>
+                <p class="font-urdu text-amber-200 text-base text-center my-2">
+                    itne hijabon par to ye aalam hai husn ka <br>
+                    kya haal ho jo dekh len parda utha ke ham
+                </p>
+                <p class="text-[11px] text-gray-400 italic mt-2 font-serif-luxury">- Jigar Muradabadi -</p>
+            </div>
+
+            <!-- CARD 4: LIPS -->
+            <div class="glass-card gold-glow-card p-6 rounded-2xl flex flex-col items-center">
+                <div class="img-container w-full h-64 mb-5 border border-amber-400/30">
+                    <img src="IMages/muskaan.png" alt="Lips" class="w-full h-full object-cover">
+                </div>
+                <span class="px-3 py-1 bg-pink-500/20 border border-pink-500/40 rounded-full text-pink-300 text-xs font-bold uppercase tracking-wider mb-3">
+                    (Smile) ✨
+                </span>
+                <p class="font-urdu text-amber-200 text-base text-center my-2">
+                    zara ik tabassum kī taklīf karna<br>
+                    ki gulzar main phool murjha rahe hain
+                </p>
+                <p class="text-[11px] text-gray-400 italic mt-2 font-serif-luxury">— Unkown —</p>
+            </div>
+
+            <!-- CARD 5: FACE -->
+            <div class="glass-card gold-glow-card p-6 rounded-2xl flex flex-col items-center">
+                <div class="img-container w-full h-64 mb-5 border border-amber-400/30">
+                    <img src="IMages/chehra.png" alt="Face" class="w-full h-full object-cover">
+                </div>
+                <span class="px-3 py-1 bg-pink-500/20 border border-pink-500/40 rounded-full text-pink-300 text-xs font-bold uppercase tracking-wider mb-3">
+                    (Chehra) 💖
+                </span>
+                <p class="font-urdu text-amber-200 text-base text-center my-2">
+                    Yeah Chehra Kitaabi Raha Saamny<br>
+                    Bari Khubsurat Parhai hoi
+                </p>
+                <p class="text-[11px] text-gray-400 italic mt-2 font-serif-luxury">— Unkown —</p>
+            </div>
+
+            <!-- CARD 6: KHUDA KI BANAWAT -->
+            <div class="glass-card gold-glow-card p-6 rounded-2xl flex flex-col items-center border-amber-400/50">
+                <div class="img-container w-full h-64 mb-5 border border-amber-400/30">
+                    <img src="IMages/lab.jpg" alt="Khuda Ki Banawat" class="w-full h-full object-cover">
+                </div>
+                <span class="px-3 py-1 bg-amber-500/20 border border-amber-400/50 rounded-full text-amber-300 text-xs font-bold uppercase tracking-wider mb-3">
+                    (Lab) ✨
+                </span>
+                <p class="font-urdu text-amber-200 text-base text-center my-2">
+                    shauq hai is dil-e-darinda ko<br>
+                    aap ke hont kaat khane ka
+                </p>
+                <p class="text-[11px] text-gray-400 italic mt-2 font-serif-luxury">— Murshid Jaun Elia Sahab —</p>
+            </div>
+
+        </div>
+
+        <!-- NAVIGATION BUTTONS -->
+        <div class="mt-12 flex flex-wrap justify-center items-center gap-6">
+            <a href="page3.html" class="px-6 py-3 rounded-full bg-white/10 border border-white/20 text-gray-300 text-xs font-bold uppercase tracking-wider hover:bg-white/20 transition-all">
+                ← Back to Page 3
+            </a>
+            <a href="page5.html" class="px-8 py-4 rounded-full bg-gradient-to-r from-amber-400 via-pink-500 to-amber-300 text-black font-bold text-sm uppercase tracking-wider shadow-lg shadow-pink-500/30 hover:scale-105 transition-all duration-300 flex items-center gap-2">
+                <span>Let's Tap for Cake Cutting</span>
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+        </div>
+
+    </main>
+
+    <script>
+        // Custom Cursor
+        const cursor = document.getElementById('custom-cursor');
+        const dot = document.getElementById('cursor-dot');
+        document.addEventListener('mousemove', (e) => {
+            cursor.style.transform = `translate(${e.clientX - 10}px, ${e.clientY - 10}px)`;
+            dot.style.transform = `translate(${e.clientX - 3}px, ${e.clientY - 3}px)`;
+        });
+
+        // Background Particles
+        const canvas = document.getElementById('particles-canvas');
+        const ctx = canvas.getContext('2d');
+        function resizeCanvas() { canvas.width = window.innerWidth; canvas.height = window.innerHeight; }
+        resizeCanvas();
+        window.addEventListener('resize', resizeCanvas);
+
+        const particles = Array.from({ length: 45 }, () => ({
+            x: Math.random() * canvas.width,
+            y: Math.random() * canvas.height,
+            radius: Math.random() * 2 + 0.5,
+            color: Math.random() > 0.5 ? '#ffd700' : '#ff2a6d',
+            velocity: { x: (Math.random() - 0.5) * 0.3, y: -Math.random() * 0.5 - 0.2 },
+            alpha: Math.random() * 0.6 + 0.2
+        }));
+
+        function animateParticles() {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            particles.forEach(p => {
+                p.x += p.velocity.x; p.y += p.velocity.y;
+                if (p.y < 0) p.y = canvas.height;
+                if (p.x < 0 || p.x > canvas.width) p.x = Math.random() * canvas.width;
+                ctx.save();
+                ctx.globalAlpha = p.alpha;
+                ctx.beginPath();
+                ctx.arc(p.x, p.y, p.radius, 0, Math.PI * 2);
+                ctx.fillStyle = p.color;
+                ctx.shadowBlur = 8;
+                ctx.shadowColor = p.color;
+                ctx.fill();
+                ctx.restore();
+            });
+            requestAnimationFrame(animateParticles);
+        }
+        animateParticles();
+    </script>
+</body>
+</html>

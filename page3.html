@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en" class="h-full">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unlock My Heart ❤️</title>
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;800&family=Great+Vibes&family=Plus+Jakarta+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        .font-cursive { font-family: 'Great Vibes', cursive; }
+        .font-serif-luxury { font-family: 'Cinzel', serif; }
+        .font-sans-clean { font-family: 'Plus Jakarta Sans', sans-serif; }
+
+        :root {
+            --bg-dark: #0a0508;
+            --gold-primary: #ffd700;
+            --rose-accent: #ff2a6d;
+            --glass-bg: rgba(255, 255, 255, 0.03);
+            --glass-border: rgba(255, 215, 0, 0.15);
+        }
+
+        body {
+            background-color: var(--bg-dark);
+            color: #ffffff;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            overflow-x: hidden;
+            cursor: none;
+        }
+
+        /* Custom Cursor Follower */
+        #custom-cursor {
+            position: fixed; top: 0; left: 0;
+            width: 20px; height: 20px;
+            border: 2px solid var(--gold-primary);
+            border-radius: 50%;
+            pointer-events: none;
+            z-index: 9999;
+            transition: transform 0.1s ease;
+            box-shadow: 0 0 12px var(--gold-primary);
+        }
+
+        #cursor-dot {
+            position: fixed; top: 0; left: 0;
+            width: 6px; height: 6px;
+            background: var(--rose-accent);
+            border-radius: 50%;
+            pointer-events: none;
+            z-index: 10000;
+            box-shadow: 0 0 8px var(--rose-accent);
+        }
+
+        .glow-gold-text {
+            text-shadow: 0 0 10px rgba(255, 215, 0, 0.5), 0 0 20px rgba(255, 215, 0, 0.3);
+        }
+
+        .gold-glow-box {
+            box-shadow: 0 12px 40px rgba(0, 0, 0, 0.9), inset 0 0 20px rgba(255, 215, 0, 0.15);
+        }
+
+        .glass-card {
+            background: var(--glass-bg);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid var(--glass-border);
+        }
+
+        .gold-gradient-text {
+            background: linear-gradient(135deg, #FFF5C0 0%, #FFD700 50%, #B8860B 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* 3D Heart Styling */
+        .heart-3d {
+            background: radial-gradient(circle at 30% 30%, #ff4d6d, #c9184a 50%, #590d22 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            filter: drop-shadow(0 15px 25px rgba(255, 42, 109, 0.6)) drop-shadow(0 0 10px rgba(255, 215, 0, 0.3));
+            animation: pulse3D 3s infinite ease-in-out;
+        }
+
+        @keyframes pulse3D {
+            0%, 100% { transform: scale(1) rotate(0deg); }
+            50% { transform: scale(1.08) rotate(2deg); }
+        }
+
+        /* 3D Fairies Animation */
+        @keyframes fairyOrbit1 {
+            0% { transform: translate(-10px, 0px) rotate(0deg) scale(1); filter: drop-shadow(0 0 10px #ff2a6d); }
+            50% { transform: translate(15px, -25px) rotate(15deg) scale(1.2); filter: drop-shadow(0 0 20px #ffd700); }
+            100% { transform: translate(-10px, 0px) rotate(0deg) scale(1); filter: drop-shadow(0 0 10px #ff2a6d); }
+        }
+
+        @keyframes fairyOrbit2 {
+            0% { transform: translate(10px, 0px) rotate(0deg) scale(1.1); filter: drop-shadow(0 0 12px #ffd700); }
+            50% { transform: translate(-20px, 20px) rotate(-20deg) scale(0.9); filter: drop-shadow(0 0 18px #ff2a6d); }
+            100% { transform: translate(10px, 0px) rotate(0deg) scale(1.1); filter: drop-shadow(0 0 12px #ffd700); }
+        }
+
+        .fairy-1 { animation: fairyOrbit1 4s infinite ease-in-out; }
+        .fairy-2 { animation: fairyOrbit2 5s infinite ease-in-out; }
+
+        /* Metallic 3D Lock & Chains */
+        .metallic-chain {
+            color: #e5e7eb;
+            background: linear-gradient(135deg, #ffffff 0%, #9ca3af 50%, #374151 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            filter: drop-shadow(2px 5px 8px rgba(0,0,0,0.8));
+        }
+
+        .metallic-padlock {
+            background: linear-gradient(145deg, #ffe066, #b8860b);
+            box-shadow: inset 2px 2px 5px rgba(255,255,255,0.8), inset -3px -3px 6px rgba(0,0,0,0.6), 0 10px 20px rgba(0,0,0,0.8);
+            border: 1px solid #ffe89c;
+        }
+
+        /* Breaking Animation Classes */
+        .chain-break-left {
+            transition: all 0.9s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            transform: translate(-150px, 180px) rotate(-720deg) scale(0.2);
+            opacity: 0;
+        }
+
+        .chain-break-right {
+            transition: all 0.9s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            transform: translate(150px, 180px) rotate(720deg) scale(0.2);
+            opacity: 0;
+        }
+
+        .lock-fall {
+            transition: all 0.9s ease-in;
+            transform: translateY(250px) rotate(360deg) scale(0.2);
+            opacity: 0;
+        }
+    </style>
+</head>
+<body class="relative min-h-screen flex flex-col justify-between items-center selection:bg-pink-500 selection:text-white">
+
+    <div id="custom-cursor"></div>
+    <div id="cursor-dot"></div>
+
+    <canvas id="particles-canvas" class="fixed inset-0 pointer-events-none z-0"></canvas>
+
+    <div class="fixed -top-32 -left-32 w-96 h-96 bg-pink-900/20 rounded-full blur-[120px] pointer-events-none"></div>
+    <div class="fixed -bottom-32 -right-32 w-96 h-96 bg-amber-600/15 rounded-full blur-[120px] pointer-events-none"></div>
+
+    <!-- Header -->
+    <header class="fixed top-0 left-0 right-0 z-50 px-6 py-4 flex justify-between items-center backdrop-blur-md bg-black/20 border-b border-white/5">
+        <div class="text-xs font-serif-luxury tracking-widest text-amber-300 flex items-center gap-2">
+            <i class="fa-solid fa-crown text-pink-500"></i>
+            <span>FOR MY MOTUUU</span>
+        </div>
+      
+
+    <!-- PAGE 3 CONTENT -->
+    <main class="relative z-10 w-full min-h-screen flex flex-col justify-center items-center pt-20 pb-12 px-4">
+        <section class="w-full max-w-xl flex flex-col items-center justify-center my-auto">
+            <div class="glass-card gold-glow-box p-8 md:p-10 rounded-3xl w-full text-center relative overflow-hidden">
+
+                <!-- Title -->
+                <p class="text-xs md:text-sm font-serif-luxury tracking-widest text-amber-300 uppercase mb-2">
+                    Agy Jany Kiliye Is Sawal Ka Jawab Do ✨
+                </p>
+                <h2 class="text-3xl md:text-4xl font-extrabold font-serif-luxury gold-gradient-text mb-6">
+                    Do You Love Me? ❤️
+                </h2>
+
+                <!-- 3D HEART, CHAINS, LOCK & FAIRIES -->
+                <div class="relative w-56 h-56 mx-auto my-4 flex items-center justify-center perspective-1000">
+                    
+                    <!-- 3D Fairies -->
+                    <div class="fairy-1 absolute -top-2 -left-2 text-3xl z-30 cursor-pointer pointer-events-none">🧚‍♀️</div>
+                    <div class="fairy-2 absolute -bottom-2 -right-2 text-3xl z-30 cursor-pointer pointer-events-none">🧚‍♀️</div>
+                    <div class="fairy-1 absolute top-1/2 -right-6 text-xl z-30 text-amber-300 pointer-events-none">✨</div>
+
+                    <!-- 3D Heart -->
+                    <i id="main-heart" class="fa-solid fa-heart text-[140px] heart-3d transition-all duration-700"></i>
+
+                    <!-- 3D Metallic Chains -->
+                    <div id="chain-left" class="absolute inset-0 flex items-center justify-center pointer-events-none z-10 transition-all duration-700">
+                        <i class="fa-solid fa-link text-4xl metallic-chain -rotate-45"></i>
+                    </div>
+                    <div id="chain-right" class="absolute inset-0 flex items-center justify-center pointer-events-none z-10 transition-all duration-700">
+                        <i class="fa-solid fa-link text-4xl metallic-chain rotate-45"></i>
+                    </div>
+
+                    <!-- 3D Padlock -->
+                    <div id="padlock" class="absolute z-20 transition-all duration-700">
+                        <div class="metallic-padlock text-gray-900 p-3.5 rounded-2xl flex items-center justify-center">
+                            <i class="fa-solid fa-lock text-3xl drop-shadow"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Status Message -->
+                <p id="status-msg" class="text-xs text-amber-200/80 italic font-sans-clean my-4 min-h-[20px]">
+                    (Sahi jawab choose karein taake dil ka taala khul sake)
+                </p>
+
+                <!-- OPTIONS BUTTONS -->
+                <div id="options-container" class="flex flex-wrap justify-center items-center gap-6 mt-4">
+                    
+                    <!-- Static YES Button -->
+                    <button id="btn-yes" class="px-8 py-3.5 rounded-full bg-white/10 border border-pink-500/40 text-pink-300 font-bold text-sm hover:bg-pink-500/20 active:scale-95 transition-all duration-300 shadow-lg">
+                        YES ❤️
+                    </button>
+
+                    <!-- Dynamic Hover/Tap NO Button -->
+                    <button id="btn-no" class="px-8 py-3.5 rounded-full bg-amber-500/20 border border-amber-400/50 text-amber-300 font-bold text-sm active:scale-95 transition-all duration-300 shadow-lg">
+                        NO 😜
+                    </button>
+                </div>
+
+                <!-- NEXT PAGE NAVIGATION (Hidden by default) -->
+                <div id="next-page-box" class="hidden mt-6 flex-col items-center gap-3">
+                    <p class="text-emerald-400 text-sm font-serif-luxury font-bold animate-pulse">
+                        Taala khul gaya hy ab Wapis ajyn naw MOTUUU 💖
+                    </p>
+                    <a href="page4.html" class="px-8 py-4 rounded-full bg-gradient-to-r from-amber-400 via-pink-500 to-amber-300 text-black font-bold text-sm uppercase tracking-wider shadow-lg shadow-pink-500/30 hover:scale-105 transition-all duration-300 flex items-center gap-2">
+                        <span>Click Here ➡️</span>
+                    </a>
+                </div>
+
+                <!-- Back Link -->
+                <div class="mt-8">
+                    <a href="page2.html" class="text-xs text-gray-400 hover:text-amber-300 transition-colors">
+                        ← Back to Page 2
+                    </a>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <script>
+        // Custom Cursor
+        const cursor = document.getElementById('custom-cursor');
+        const dot = document.getElementById('cursor-dot');
+        document.addEventListener('mousemove', (e) => {
+            cursor.style.transform = `translate(${e.clientX - 10}px, ${e.clientY - 10}px)`;
+            dot.style.transform = `translate(${e.clientX - 3}px, ${e.clientY - 3}px)`;
+        });
+
+        // Background Particles
+        const canvas = document.getElementById('particles-canvas');
+        const ctx = canvas.getContext('2d');
+        function resizeCanvas() { canvas.width = window.innerWidth; canvas.height = window.innerHeight; }
+        resizeCanvas();
+        window.addEventListener('resize', resizeCanvas);
+
+        const particles = Array.from({ length: 45 }, () => ({
+            x: Math.random() * canvas.width,
+            y: Math.random() * canvas.height,
+            radius: Math.random() * 2 + 0.5,
+            color: Math.random() > 0.5 ? '#ffd700' : '#ff2a6d',
+            velocity: { x: (Math.random() - 0.5) * 0.3, y: -Math.random() * 0.5 - 0.2 },
+            alpha: Math.random() * 0.6 + 0.2
+        }));
+
+        function animateParticles() {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            particles.forEach(p => {
+                p.x += p.velocity.x; p.y += p.velocity.y;
+                if (p.y < 0) p.y = canvas.height;
+                if (p.x < 0 || p.x > canvas.width) p.x = Math.random() * canvas.width;
+                ctx.save();
+                ctx.globalAlpha = p.alpha;
+                ctx.beginPath();
+                ctx.arc(p.x, p.y, p.radius, 0, Math.PI * 2);
+                ctx.fillStyle = p.color;
+                ctx.shadowBlur = 8;
+                ctx.shadowColor = p.color;
+                ctx.fill();
+                ctx.restore();
+            });
+            requestAnimationFrame(animateParticles);
+        }
+        animateParticles();
+
+        // Interactive Button Logic
+        const btnYes = document.getElementById('btn-yes');
+        const btnNo = document.getElementById('btn-no');
+        const statusMsg = document.getElementById('status-msg');
+        const chainLeft = document.getElementById('chain-left');
+        const chainRight = document.getElementById('chain-right');
+        const padlock = document.getElementById('padlock');
+        const mainHeart = document.getElementById('main-heart');
+        const optionsContainer = document.getElementById('options-container');
+        const nextPageBox = document.getElementById('next-page-box');
+
+        // Mouse Enter / Touch Start -> Change to YES
+        function transformToYes() {
+            btnNo.innerText = "YES 😍";
+            btnNo.classList.remove('bg-amber-500/20', 'border-amber-400/50', 'text-amber-300');
+            btnNo.classList.add('bg-pink-600', 'border-pink-400', 'text-white', 'shadow-pink-500/50', 'scale-105');
+        }
+
+        // Mouse Leave -> Change back to NO
+        function revertToNo() {
+            btnNo.innerText = "NO 😜";
+            btnNo.classList.remove('bg-pink-600', 'border-pink-400', 'text-white', 'shadow-pink-500/50', 'scale-105');
+            btnNo.classList.add('bg-amber-500/20', 'border-amber-400/50', 'text-amber-300');
+        }
+
+        btnNo.addEventListener('mouseenter', transformToYes);
+        btnNo.addEventListener('mouseleave', revertToNo);
+        btnNo.addEventListener('touchstart', transformToYes);
+
+        // Click on static YES -> No action, only hint
+        btnYes.addEventListener('click', () => {
+            statusMsg.innerText = "Sahi button click karein 😜 (Dusra try karo!)";
+            statusMsg.className = "text-xs text-pink-400 italic font-sans-clean my-4 font-bold";
+        });
+
+        // Click on transformed NO button -> Unlock Heart
+        btnNo.addEventListener('click', () => {
+            // Break animation
+            chainLeft.classList.add('chain-break-left');
+            chainRight.classList.add('chain-break-right');
+            padlock.classList.add('lock-fall');
+
+            // Heart Unlocked Glow
+            mainHeart.classList.remove('heart-3d');
+            mainHeart.style.background = 'radial-gradient(circle at 30% 30%, #ff0055, #ff2a6d 70%, #990033)';
+            mainHeart.style.webkitBackgroundClip = 'text';
+            mainHeart.style.filter = 'drop-shadow(0 0 35px #ff2a6d)';
+            mainHeart.classList.add('scale-125', 'animate-pulse');
+
+            // Show Navigation
+            statusMsg.innerText = "Go Next ka option aagaya hai!";
+            statusMsg.className = "text-sm text-emerald-400 font-bold my-4";
+
+            optionsContainer.style.display = 'none';
+            nextPageBox.classList.remove('hidden');
+            nextPageBox.classList.add('flex');
+        });
+    </script>
+</body>
+</html>

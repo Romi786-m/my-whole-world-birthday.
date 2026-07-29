@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en" class="h-full">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Ultimate Proposal 🎉 Page 6</title>
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;800&family=Great+Vibes&family=Plus+Jakarta+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        .font-cursive { font-family: 'Great Vibes', cursive; }
+        .font-serif-luxury { font-family: 'Cinzel', serif; }
+        .font-sans-clean { font-family: 'Plus Jakarta Sans', sans-serif; }
+
+        :root {
+            --bg-dark: #0a0508;
+            --gold-primary: #ffd700;
+            --rose-accent: #ff2a6d;
+            --glass-bg: rgba(255, 255, 255, 0.03);
+            --glass-border: rgba(255, 215, 0, 0.2);
+        }
+
+        body {
+            background-color: var(--bg-dark);
+            color: #ffffff;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            overflow-x: hidden;
+            cursor: none;
+        }
+
+        /* Custom Cursor Follower */
+        #custom-cursor {
+            position: fixed; top: 0; left: 0;
+            width: 20px; height: 20px;
+            border: 2px solid var(--gold-primary);
+            border-radius: 50%;
+            pointer-events: none;
+            z-index: 9999;
+            transition: transform 0.1s ease;
+            box-shadow: 0 0 12px var(--gold-primary);
+        }
+
+        #cursor-dot {
+            position: fixed; top: 0; left: 0;
+            width: 6px; height: 6px;
+            background: var(--rose-accent);
+            border-radius: 50%;
+            pointer-events: none;
+            z-index: 10000;
+            box-shadow: 0 0 8px var(--rose-accent);
+        }
+
+        .gold-glow-box {
+            box-shadow: 0 12px 40px rgba(0, 0, 0, 0.9), inset 0 0 20px rgba(255, 215, 0, 0.15);
+        }
+
+        .glass-card {
+            background: var(--glass-bg);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid var(--glass-border);
+        }
+
+        .gold-gradient-text {
+            background: linear-gradient(135deg, #FFF5C0 0%, #FFD700 50%, #B8860B 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* Gift Box & Ribbon Animations */
+        #gift-box-container {
+            perspective: 1000px;
+        }
+
+        .ribbon-untie {
+            transform: scale(1.3) rotate(45deg);
+            opacity: 0;
+            transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .lid-open {
+            transform: translateY(-120px) rotate(-25deg);
+            opacity: 0;
+            transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        /* Ring Emerging Animation */
+        .ring-emerge {
+            animation: ringFloat 3s infinite alternate ease-in-out;
+        }
+
+        @keyframes ringFloat {
+            0% { transform: translateY(0) scale(1) rotate(0deg); filter: drop-shadow(0 0 15px #ffd700); }
+            100% { transform: translateY(-20px) scale(1.1) rotate(5deg); filter: drop-shadow(0 0 35px #ffffff); }
+        }
+
+        /* Pigeon Flying Animation */
+        .pigeon-left {
+            animation: pigeonFlyLeft 1.2s forwards ease-out;
+        }
+        .pigeon-right {
+            animation: pigeonFlyRight 1.2s forwards ease-out;
+        }
+
+        @keyframes pigeonFlyLeft {
+            0% { transform: translate(-100px, 50px) scale(0.5); opacity: 0; }
+            100% { transform: translate(0, 0) scale(1); opacity: 1; }
+        }
+
+        @keyframes pigeonFlyRight {
+            0% { transform: translate(100px, 50px) scale(0.5); opacity: 0; }
+            100% { transform: translate(0, 0) scale(1); opacity: 1; }
+        }
+    </style>
+</head>
+<body class="relative min-h-screen flex flex-col justify-between items-center selection:bg-pink-500 selection:text-white">
+
+    <div id="custom-cursor"></div>
+    <div id="cursor-dot"></div>
+
+    <!-- Canvas for Dynamic Fireworks -->
+    <canvas id="fireworks-canvas" class="fixed inset-0 pointer-events-none z-0"></canvas>
+
+    <div class="fixed -top-32 -left-32 w-96 h-96 bg-pink-900/20 rounded-full blur-[120px] pointer-events-none"></div>
+    <div class="fixed -bottom-32 -right-32 w-96 h-96 bg-amber-600/15 rounded-full blur-[120px] pointer-events-none"></div>
+
+    <!-- Header -->
+    <header class="fixed top-0 left-0 right-0 z-50 px-6 py-4 flex justify-between items-center backdrop-blur-md bg-black/30 border-b border-white/5">
+        <div class="text-xs font-serif-luxury tracking-widest text-amber-300 flex items-center gap-2">
+            <i class="fa-solid fa-crown text-pink-500"></i>
+            <span>FOR MY MOTUUU</span>
+        </div>
+       
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main class="relative z-10 w-full min-h-screen flex flex-col justify-center items-center pt-20 pb-12 px-4">
+        
+        <section class="w-full max-w-2xl flex flex-col items-center justify-center my-auto">
+            <div class="glass-card gold-glow-box p-6 md:p-10 rounded-3xl w-full text-center relative overflow-hidden flex flex-col items-center min-h-[500px]">
+
+                <!-- Instruction Banner -->
+                <p id="box-instruction" class="text-xs md:text-sm text-amber-300 font-serif-luxury tracking-widest uppercase mb-4 animate-bounce">
+                    🎁 Gift Box Par Tap Karke Ribbon Kholiye!
+                </p>
+
+                <!-- GIFT BOX CONTAINER -->
+                <div id="gift-box-container" class="relative w-64 h-64 md:w-80 md:h-80 flex items-center justify-center cursor-pointer my-4">
+                    
+                    <!-- Floating Real Diamond Ring (Initially Hidden) -->
+                    <div id="diamond-ring" class="hidden absolute z-30 text-7xl md:text-9xl ring-emerge transition-all duration-1000">
+                        💍
+                    </div>
+
+                    <!-- Gift Box Structure -->
+                    <div id="box-wrapper" class="relative w-full h-full flex flex-col items-center justify-end">
+                        
+                        <!-- Lid -->
+                        <div id="box-lid" class="absolute top-12 z-20 w-52 h-14 md:w-64 md:h-16 bg-gradient-to-r from-red-800 via-rose-600 to-red-800 rounded-md border-2 border-amber-400 shadow-xl transition-all duration-700 flex items-center justify-center">
+                            <!-- Lid Bow Ribbon -->
+                            <div id="box-ribbon-bow" class="text-4xl text-amber-300 absolute -top-6 transition-all duration-700">🎀</div>
+                        </div>
+
+                        <!-- Vertical & Horizontal Ribbon Cross -->
+                        <div id="box-ribbon-v" class="absolute z-20 w-8 h-48 bg-gradient-to-b from-amber-300 via-amber-500 to-amber-300 border-x border-amber-200 transition-all duration-700"></div>
+
+                        <!-- Box Body -->
+                        <div id="box-body" class="z-10 w-48 h-40 md:w-60 md:h-48 bg-gradient-to-br from-red-900 via-pink-950 to-red-950 rounded-b-xl border-2 border-amber-400/60 shadow-2xl relative overflow-hidden">
+                            <div class="absolute inset-0 bg-amber-400/5"></div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- PROPOSAL MESSAGE WITH PIGEONS (Initially Hidden) -->
+                <div id="proposal-container" class="hidden flex-col items-center w-full z-40 mt-2">
+                    
+                    <!-- Pigeon Flying Header -->
+                    <div class="flex items-center justify-center gap-4 w-full mb-2">
+                        <span class="text-4xl md:text-5xl pigeon-left">🕊️</span>
+                        <div class="h-0.5 bg-gradient-to-r from-transparent via-amber-400 to-transparent flex-1"></div>
+                        <span class="text-4xl md:text-5xl pigeon-right">🕊️</span>
+                    </div>
+
+                    <!-- Parchment Note Scroll -->
+                    <div class="bg-amber-100/10 border-2 border-amber-400/60 backdrop-blur-md rounded-2xl p-6 md:p-8 w-full shadow-2xl text-center relative">
+                        <p class="text-xs font-serif-luxury text-pink-300 tracking-widest uppercase mb-2">My Dearest Roomi</p>
+                        
+                        <h2 class="text-2xl md:text-4xl font-serif-luxury gold-gradient-text font-extrabold leading-tight my-3">
+                            "Will You Be Mother Of My Future Childrens?"
+                        </h2>
+                        
+                        <p class="text-xs text-gray-300 italic font-sans-clean mt-2">
+                            Aapki haan meri poori duniya ko roshan kar degi... ❤️
+                        </p>
+
+                        <!-- YES / NO BUTTONS -->
+                        <div class="flex justify-center items-center gap-6 mt-6">
+                            <button onclick="handleResponse('yes')" class="px-8 py-3 rounded-full bg-gradient-to-r from-emerald-500 to-green-600 text-white font-bold text-sm tracking-wider shadow-lg shadow-green-500/30 hover:scale-105 active:scale-95 transition-all">
+                                YES 💖
+                            </button>
+                            <button onclick="handleResponse('no')" class="px-8 py-3 rounded-full bg-gradient-to-r from-rose-600 to-red-700 text-white font-bold text-sm tracking-wider shadow-lg shadow-rose-600/30 hover:scale-105 active:scale-95 transition-all">
+                                NO 💕
+                            </button>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FINAL DIALOG MODAL -->
+    <div id="final-modal" class="fixed inset-0 bg-black/80 backdrop-blur-md z-50 hidden flex-col justify-center items-center p-4">
+        <div class="glass-card gold-glow-box p-8 md:p-12 rounded-3xl max-w-md w-full text-center flex flex-col items-center gap-4 animate-bounce">
+            <div class="text-6xl">✨💖✨</div>
+            <h3 class="text-2xl md:text-3xl font-serif-luxury gold-gradient-text font-bold">
+                Ok Bye Bye Take Care! Allah Hafiz
+            </h3>
+            <p class="text-xs text-pink-300 italic">Always stay happy & blessed! ❤️</p>
+        </div>
+    </div>
+
+    <script>
+        // Custom Cursor
+        const cursor = document.getElementById('custom-cursor');
+        const dot = document.getElementById('cursor-dot');
+
+        document.addEventListener('mousemove', (e) => {
+            cursor.style.transform = `translate(${e.clientX - 10}px, ${e.clientY - 10}px)`;
+            dot.style.transform = `translate(${e.clientX - 3}px, ${e.clientY - 3}px)`;
+        });
+
+        // GIFT BOX OPENING STEPS
+        let step = 0; // 0 = Locked, 1 = Ribbon Untied, 2 = Box Lid Opened
+        const boxContainer = document.getElementById('gift-box-container');
+        const boxInstruction = document.getElementById('box-instruction');
+        const ribbonBow = document.getElementById('box-ribbon-bow');
+        const ribbonV = document.getElementById('box-ribbon-v');
+        const boxLid = document.getElementById('box-lid');
+        const diamondRing = document.getElementById('diamond-ring');
+        const proposalContainer = document.getElementById('proposal-container');
+
+        boxContainer.addEventListener('click', () => {
+            if (step === 0) {
+                // Step 1: Untie Ribbon
+                ribbonBow.classList.add('ribbon-untie');
+                ribbonV.classList.add('ribbon-untie');
+                boxInstruction.innerText = "✨ Ab Tap Karke Box Kholiye! ✨";
+                step = 1;
+            } else if (step === 1) {
+                // Step 2: Open Lid & Emerge Diamond Ring
+                boxLid.classList.add('lid-open');
+                boxInstruction.style.display = 'none';
+
+                setTimeout(() => {
+                    diamondRing.classList.remove('hidden');
+                    // Launch Fireworks Engine
+                    isFireworksActive = true;
+                    loopFireworks();
+                }, 400);
+
+                setTimeout(() => {
+                    proposalContainer.classList.remove('hidden');
+                    proposalContainer.classList.add('flex');
+                }, 1000);
+
+                step = 2;
+            }
+        });
+
+        // HIGH END FIREWORKS ENGINE
+        const fwCanvas = document.getElementById('fireworks-canvas');
+        const fwCtx = fwCanvas.getContext('2d');
+        function resizeFwCanvas() { fwCanvas.width = window.innerWidth; fwCanvas.height = window.innerHeight; }
+        resizeFwCanvas();
+        window.addEventListener('resize', resizeFwCanvas);
+
+        let fireworks = [];
+        let particles = [];
+
+        class Firework {
+            constructor(startX, startY, targetX, targetY) {
+                this.x = startX; this.y = startY;
+                this.startX = startX; this.startY = startY;
+                this.targetX = targetX; this.targetY = targetY;
+                this.distanceToTarget = Math.hypot(targetX - startX, targetY - startY);
+                this.distanceTraveled = 0;
+                this.coordinates = [];
+                this.coordinateCount = 3;
+                while (this.coordinateCount--) { this.coordinates.push([this.x, this.y]); }
+                this.angle = Math.atan2(targetY - startY, targetX - startX);
+                this.speed = 3;
+                this.acceleration = 1.05;
+                this.brightness = Math.random() * 50 + 50;
+            }
+
+            update(index) {
+                this.coordinates.pop();
+                this.coordinates.unshift([this.x, this.y]);
+                this.speed *= this.acceleration;
+                const vx = Math.cos(this.angle) * this.speed;
+                const vy = Math.sin(this.angle) * this.speed;
+                this.distanceTraveled = Math.hypot(this.startX - (this.x + vx), this.startY - (this.y + vy));
+
+                if (this.distanceTraveled >= this.distanceToTarget) {
+                    createParticles(this.targetX, this.targetY);
+                    fireworks.splice(index, 1);
+                } else {
+                    this.x += vx; this.y += vy;
+                }
+            }
+
+            draw() {
+                fwCtx.beginPath();
+                fwCtx.moveTo(this.coordinates[this.coordinates.length - 1][0], this.coordinates[this.coordinates.length - 1][1]);
+                fwCtx.lineTo(this.x, this.y);
+                fwCtx.strokeStyle = `hsl(${Math.random() * 60 + 340}, 100%, ${this.brightness}%)`;
+                fwCtx.stroke();
+            }
+        }
+
+        class Particle {
+            constructor(x, y) {
+                this.x = x; this.y = y;
+                this.coordinates = [];
+                this.coordinateCount = 5;
+                while (this.coordinateCount--) { this.coordinates.push([this.x, this.y]); }
+                this.angle = Math.random() * Math.PI * 2;
+                this.speed = Math.random() * 10 + 1;
+                this.friction = 0.95;
+                this.gravity = 1;
+                this.hue = Math.random() * 60 + 340;
+                this.brightness = Math.random() * 60 + 40;
+                this.alpha = 1;
+                this.decay = Math.random() * 0.015 + 0.015;
+            }
+
+            update(index) {
+                this.coordinates.pop();
+                this.coordinates.unshift([this.x, this.y]);
+                this.speed *= this.friction;
+                this.x += Math.cos(this.angle) * this.speed;
+                this.y += Math.sin(this.angle) * this.speed + this.gravity;
+                this.alpha -= this.decay;
+
+                if (this.alpha <= this.decay) {
+                    particles.splice(index, 1);
+                }
+            }
+
+            draw() {
+                fwCtx.beginPath();
+                fwCtx.moveTo(this.coordinates[this.coordinates.length - 1][0], this.coordinates[this.coordinates.length - 1][1]);
+                fwCtx.lineTo(this.x, this.y);
+                fwCtx.strokeStyle = `hsla(${this.hue}, 100%, ${this.brightness}%, ${this.alpha})`;
+                fwCtx.lineWidth = 2;
+                fwCtx.stroke();
+            }
+        }
+
+        function createParticles(x, y) {
+            let particleCount = 60;
+            while (particleCount--) {
+                particles.push(new Particle(x, y));
+            }
+        }
+
+        let isFireworksActive = false;
+
+        function loopFireworks() {
+            if (!isFireworksActive) return;
+            requestAnimationFrame(loopFireworks);
+
+            fwCtx.globalCompositeOperation = 'destination-out';
+            fwCtx.fillStyle = 'rgba(0, 0, 0, 0.2)';
+            fwCtx.fillRect(0, 0, fwCanvas.width, fwCanvas.height);
+            fwCtx.globalCompositeOperation = 'lighter';
+
+            let i = fireworks.length;
+            while (i--) {
+                fireworks[i].draw();
+                fireworks[i].update(i);
+            }
+
+            let j = particles.length;
+            while (j--) {
+                particles[j].draw();
+                particles[j].update(j);
+            }
+
+            if (Math.random() < 0.15) {
+                const startX = fwCanvas.width / 2 + (Math.random() - 0.5) * 200;
+                const targetX = Math.random() * fwCanvas.width;
+                const targetY = Math.random() * (fwCanvas.height / 2);
+                fireworks.push(new Firework(startX, fwCanvas.height, targetX, targetY));
+            }
+        }
+
+        // RESPONSE HANDLER
+        function handleResponse(choice) {
+            const finalModal = document.getElementById('final-modal');
+            finalModal.classList.remove('hidden');
+            finalModal.classList.add('flex');
+        }
+    </script>
+</body>
+</html>
